@@ -1,0 +1,24 @@
+name = "prophecy-person-monitor"
+
+main = "src/index.js"
+
+compatibility_date = "2026-08-28"
+
+workers_dev = true
+
+[vars]
+APP_VERSION = "2.0.0"
+AI_MODE = "browser"
+
+# Sensitive values এখানে রাখবে না.
+# এগুলো Cloudflare Secrets হিসেবে add করবে:
+#
+# WORKER_API_KEY
+# DVR_IP
+# DVR_USERNAME
+# DVR_PASSWORD
+# DVR_HTTP_PORT
+# DVR_RTSP_PORT
+# DVR_ONVIF_PORT
+# DVR_CHANNEL
+# DVR_REMOTE_ACCESS
